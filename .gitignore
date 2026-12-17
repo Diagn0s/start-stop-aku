@@ -1,7 +1,7 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
 # dependencies
-/node_modules
+node_modules/
 /.pnp
 .pnp.*
 .yarn/*
@@ -14,7 +14,7 @@
 /coverage
 
 # next.js
-/.next/
+.next/
 /out/
 
 # production
@@ -33,9 +33,23 @@ yarn-error.log*
 # env files (can opt-in for committing if needed)
 .env*
 
+# .NET secrets (contains real DB/JWT credentials once filled in)
+appsettings.Development.json
+appsettings.Production.json
+
+# .NET build output
+bin/
+obj/
+
+# deployment build output (contains baked-in production secrets)
+publish/
+
 # vercel
 .vercel
 
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# claude local settings
+.claude/settings.local.json

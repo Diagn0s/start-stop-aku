@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/StartStopAku.Api/StartStopAku.Api.csproj" />
+    <Project Path="src/StartStopAku.Application/StartStopAku.Application.csproj" />
+    <Project Path="src/StartStopAku.Domain/StartStopAku.Domain.csproj" />
+    <Project Path="src/StartStopAku.Infrastructure/StartStopAku.Infrastructure.csproj" />
+  </Folder>
+</Solution>
